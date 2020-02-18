@@ -4,6 +4,8 @@ Welcome to the PhotoSite wiki!
 Simple PhotoSite in Ruby on Rails using SQLite database
 Nischitha Chottanahalli Nagaraju (zj2583)
 
+Youtube link : https://youtu.be/VBjClYs5EHc
+
 
 Objective: The objective of this project is to get hands on experience in Ruby on Rails application using 
 SQLite  Database by creating a PhotoSite application.
