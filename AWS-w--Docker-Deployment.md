@@ -178,56 +178,32 @@ Section 4: Youtube URL
 https://youtu.be/hbqpNTBSD-8
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Section 5 : 
 Special Issue 1 : What happens when an instance stops running?
-
 
 When the instance in AWS EC2 is stopped, all the data present in the instance will be destroyed or not accessible. So we need to freeze the instance. This can be done by following steps 
 
 Select the instance which needs to be freezed. Create the image of the instance . 
-
-
+![image](https://user-images.githubusercontent.com/61173798/75949014-dd880280-5e59-11ea-8bc8-03fbad9b096e.png)
 
 
 After we create the image of the instance, a new AMI will be created and also a new snapshot will be created.
 
-
-
-
+![image](https://user-images.githubusercontent.com/61173798/75949050-ee387880-5e59-11ea-9801-b401c471bd16.png)
+![image](https://user-images.githubusercontent.com/61173798/75949066-f7294a00-5e59-11ea-8dd3-41dff4237824.png)
 
 
 Stop the instance and Detach the existing volume with the instance. 
 Now go to the snapshots, and In the actions tab: create volume by given name , select the region as instance region. 
 
+![image](https://user-images.githubusercontent.com/61173798/75949079-04463900-5e5a-11ea-9a90-e3fa806d53e7.png)
 
 
 Delete the old volume which was previously attached to the instance we stopped. 
 Attach the newly created volume to the instance. 
 Select the Instance ID and device same as that of our instance and click attach. 
 
+![image](https://user-images.githubusercontent.com/61173798/75949095-11fbbe80-5e5a-11ea-89d1-1fb8e39cdecf.png)
 
 
 Now start the instance again.
@@ -240,28 +216,23 @@ If we stop and start an instance in AWS EC2, the IP address of the instance is c
 We can revert this behavior by using Elastic IP. Elastic IP allows the user to create an IP and associate with the instance. Once the IP is associated, it doesn’t change when we reboot the instance.  
 
 Charges for Elastic IPs 
+![image](https://user-images.githubusercontent.com/61173798/75949118-2049da80-5e5a-11ea-85c7-8c7ee91f978a.png)
 
 
 Create an Elastic IP 
 
-
-
-
-
+![image](https://user-images.githubusercontent.com/61173798/75949146-322b7d80-5e5a-11ea-847d-5632f46a201a.png)
 
 
 Allocate Elastic IP Address 
 
+![image](https://user-images.githubusercontent.com/61173798/75949167-43748a00-5e5a-11ea-99e2-1016bee65183.png)
 
 
 Associate instance with IP 
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/61173798/75949185-54250000-5e5a-11ea-9fd1-4851607235ac.png)
 
 New Elastic IP is associated with the instance 
 
+![image](https://user-images.githubusercontent.com/61173798/75949213-63a44900-5e5a-11ea-8a12-9e8b37c796b8.png)
 
