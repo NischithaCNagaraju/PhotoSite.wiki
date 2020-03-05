@@ -209,6 +209,8 @@ Select the Instance ID and device same as that of our instance and click attach.
 Now start the instance again.
 Run the Photo site application. Now we are running the application using the backup data which we created. 
 
+Cost of this operation is based on the Storage size and the frequency of usage. 
+
 **Section 6: **
 **Special Issue 2: What happens when you reboot an instance and what can you do?**
 
