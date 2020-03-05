@@ -212,8 +212,8 @@ Run the Photo site application. Now we are running the application using the bac
 **Section 6: **
 **Special Issue 2: What happens when you reboot an instance and what can you do?**
 
-**If we stop and start an instance in AWS EC2, the IP address of the instance is changed. So, if we need to connect from a local machine, we need to ssh using a new IP address. **
-**We can revert this behavior by using Elastic IP. Elastic IP allows the user to create an IP and associate with the instance. Once the IP is associated, it doesn’t change when we reboot the instance.**  
+****If we stop and start an instance in AWS EC2, the IP address of the instance is changed. So, if we need to connect from a local machine, we need to ssh using a new IP address. ****
+****We can revert this behavior by using Elastic IP. Elastic IP allows the user to create an IP and associate with the instance. Once the IP is associated, it doesn’t change when we reboot the instance.****  
 
 Charges for Elastic IPs 
 ![image](https://user-images.githubusercontent.com/61173798/75949118-2049da80-5e5a-11ea-85c7-8c7ee91f978a.png)
