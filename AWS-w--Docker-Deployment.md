@@ -22,17 +22,17 @@ Section 2: Demonstration of Application working
 Login to AWS Console. We can find EC2 option in the All services tab
 ![image](https://user-images.githubusercontent.com/61173798/75943973-5895ec80-5e4b-11ea-89e5-e0ffe49df0db.png)
 
-
 Launch instance 
 
-
+![image](https://user-images.githubusercontent.com/61173798/75944030-80855000-5e4b-11ea-9ef1-002c019362b4.png)
 
 As conveyed, Launch an Ubuntu server 16.04 LTS (HVM) , SSD Volume type 
 
+![image](https://user-images.githubusercontent.com/61173798/75944065-9bf05b00-5e4b-11ea-8d07-267c81e12f51.png)
 
 
 Choose a Free tier instance type 
-
+![image](https://user-images.githubusercontent.com/61173798/75944101-aca0d100-5e4b-11ea-971b-8ca60848d8e3.png)
 
 
 Leave it to the default setting
