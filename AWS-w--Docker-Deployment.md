@@ -59,15 +59,23 @@ Instance is running
 
 
 
+![image](https://user-images.githubusercontent.com/61173798/75948641-df04fb00-5e58-11ea-8b84-f950a886f062.png)
+
+
+
+
 
 Instance details 
+![image](https://user-images.githubusercontent.com/61173798/75948687-f7751580-5e58-11ea-8111-80921afff35f.png)
 
 
 
 SSH to Amazon EC2 from your local machine. 
+![image](https://user-images.githubusercontent.com/61173798/75948717-05c33180-5e59-11ea-97e6-6656b6a059ea.png)
 
 
 Set Docker in EC2 instance 
+![image](https://user-images.githubusercontent.com/61173798/75948743-12478a00-5e59-11ea-999d-b940a59aeae4.png)
 
 
 Docker version 
@@ -141,11 +149,13 @@ PhotoSite.zip                                                                   
 Build Docker container. 
 
 Docker file 
+![image](https://user-images.githubusercontent.com/61173798/75948762-255a5a00-5e59-11ea-8444-67086c5bb267.png)
 
 
 
 sudo docker build -t photo-suite .
 
+![image](https://user-images.githubusercontent.com/61173798/75948794-3b681a80-5e59-11ea-825a-824e56a77c32.png)
 
 Deploy the photo site application 
 
@@ -153,65 +163,11 @@ Deploy the photo site application
 Photo site Website  :: Main Index page 
 
 
+![image](https://user-images.githubusercontent.com/61173798/75948902-871ac400-5e59-11ea-84c3-c2f8ecdc51bb.png)
 
+![image](https://user-images.githubusercontent.com/61173798/75948922-93068600-5e59-11ea-9041-1b0af903b044.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/61173798/75948943-a0237500-5e59-11ea-970d-3e2d1e6e4322.png)
 
 Section 3: Discussion of anything not working
 
