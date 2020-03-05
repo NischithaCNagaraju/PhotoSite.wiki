@@ -1,10 +1,10 @@
-Project R2 - Install Simple PhotoSite in Ruby on Rails use SQLite database ONTO an Amazon EC2 instance
+**Project R2 - Install Simple PhotoSite in Ruby on Rails use SQLite database ONTO an Amazon EC2 instance**
 
-Nischitha Chottanahalli Nagaraju
-UID : zj2583
-Course Number: CS651
+**Nischitha Chottanahalli Nagaraju**
+**UID : zj2583**
+**Course Number: CS651**
 
-Section 1: Introduction and Purpose
+**Section 1: Introduction and Purpose**
 
 This project is categorized into two steps. Initially, we implemented a Photosite web application built in Ruby on Rails using SQLite database. Later, we are deploying the same into an Amazon EC2 instance. This project uses the Model View Controller(MVC) pattern to implement various elements of the application. We are using the same application built in project 1 and it is deployed into the EC2 instance using Docker container.
 
@@ -17,45 +17,45 @@ The main purpose of this project is to
 * Setup ruby and rails on this ubuntu machine using docker container
 * Deploy the same and run the PhotoSite application in a web browser.
 
-Section 2: Demonstration of Application working
+**Section 2: Demonstration of Application working**
 
-Login to AWS Console. We can find EC2 option in the All services tab
+**Login to AWS Console. We can find EC2 option in the All services tab**
 ![image](https://user-images.githubusercontent.com/61173798/75943973-5895ec80-5e4b-11ea-89e5-e0ffe49df0db.png)
 
-Launch instance 
+**Launch instance** 
 
 ![image](https://user-images.githubusercontent.com/61173798/75944030-80855000-5e4b-11ea-9ef1-002c019362b4.png)
 
-As conveyed, Launch an Ubuntu server 16.04 LTS (HVM) , SSD Volume type 
+**As conveyed, Launch an Ubuntu server 16.04 LTS (HVM) , SSD Volume type** 
 
 ![image](https://user-images.githubusercontent.com/61173798/75944065-9bf05b00-5e4b-11ea-8d07-267c81e12f51.png)
 
 
-Choose a Free tier instance type 
+**Choose a Free tier instance type** 
 ![image](https://user-images.githubusercontent.com/61173798/75944101-aca0d100-5e4b-11ea-971b-8ca60848d8e3.png)
 
 
-Leave it to the default setting
+**Leave it to the default setting**
 
 ![image](https://user-images.githubusercontent.com/61173798/75948506-7e75be00-5e58-11ea-9d5d-460719472aba.png)
 
-Configure security group
+**Configure security group**
 ![image](https://user-images.githubusercontent.com/61173798/75948520-85043580-5e58-11ea-83de-a8371b43c3f4.png)
 
 
 
 
-Launch the ubuntu instance 
+**Launch the ubuntu instance** 
 ![image](https://user-images.githubusercontent.com/61173798/75948551-9cdbb980-5e58-11ea-9d43-0c26bb89f74e.png)
 
 
 
-Create new key pair 
+**Create new key pair** 
 
 ![image](https://user-images.githubusercontent.com/61173798/75948569-aebd5c80-5e58-11ea-9dd2-29b8c4b930d0.png)
 
 
-Instance is running 
+**Instance is running** 
 
 
 
@@ -65,25 +65,25 @@ Instance is running
 
 
 
-Instance details 
+**Instance details** 
 ![image](https://user-images.githubusercontent.com/61173798/75948687-f7751580-5e58-11ea-8111-80921afff35f.png)
 
 
 
-SSH to Amazon EC2 from your local machine. 
+**SSH to Amazon EC2 from your local machine.** 
 ![image](https://user-images.githubusercontent.com/61173798/75948717-05c33180-5e59-11ea-97e6-6656b6a059ea.png)
 
 
-Set Docker in EC2 instance 
+**Set Docker in EC2 instance** 
 ![image](https://user-images.githubusercontent.com/61173798/75948743-12478a00-5e59-11ea-999d-b940a59aeae4.png)
 
 
-Docker version 
+**Docker version** 
 
 ubuntu@ip-172-31-44-16:~/project$ sudo docker -v
 Docker version 19.03.6, build 369ce74a3c
 
-Docker info 
+**Docker info** 
 
 ubuntu@ip-172-31-44-16:~/project$ sudo docker info 
 Client:
@@ -148,7 +148,7 @@ Warning: Permanently added 'ec2-54-146-174-75.compute-1.amazonaws.com,54.146.174
 PhotoSite.zip                                                                                                 99%   29MB 412.2KB/s   01:12    
 Build Docker container. 
 
-Docker file 
+**Docker file** 
 ![image](https://user-images.githubusercontent.com/61173798/75948762-255a5a00-5e59-11ea-8444-67086c5bb267.png)
 
 
@@ -160,7 +160,7 @@ sudo docker build -t photo-suite .
 Deploy the photo site application 
 
 
-Photo site Website  :: Main Index page 
+**Photo site Website  :: Main Index page** 
 
 
 ![image](https://user-images.githubusercontent.com/61173798/75948902-871ac400-5e59-11ea-84c3-c2f8ecdc51bb.png)
@@ -169,19 +169,19 @@ Photo site Website  :: Main Index page
 
 ![image](https://user-images.githubusercontent.com/61173798/75948943-a0237500-5e59-11ea-970d-3e2d1e6e4322.png)
 
-Section 3: Discussion of anything not working
+**Section 3: Discussion of anything not working**
 
 All the requirements of the project R2 are working completely. Project R1 is working successfully and instance has been created in Amazon EC2 and application is deployed into the instance and running successfully using docker container. 
 
-Section 4: Youtube URL
+**Section 4: Youtube URL**
 
 https://youtu.be/hbqpNTBSD-8
 
 
-Section 5 : 
-Special Issue 1 : What happens when an instance stops running?
+**Section 5 : **
+**Special Issue 1 : What happens when an instance stops running?**
 
-When the instance in AWS EC2 is stopped, all the data present in the instance will be destroyed or not accessible. So we need to freeze the instance. This can be done by following steps 
+**When the instance in AWS EC2 is stopped, all the data present in the instance will be destroyed or not accessible. So we need to freeze the instance. This can be done by following steps** 
 
 Select the instance which needs to be freezed. Create the image of the instance . 
 ![image](https://user-images.githubusercontent.com/61173798/75949014-dd880280-5e59-11ea-8bc8-03fbad9b096e.png)
@@ -209,11 +209,11 @@ Select the Instance ID and device same as that of our instance and click attach.
 Now start the instance again.
 Run the Photo site application. Now we are running the application using the backup data which we created. 
 
-Section 6: 
-Special Issue 2: What happens when you reboot an instance and what can you do?
+**Section 6: **
+**Special Issue 2: What happens when you reboot an instance and what can you do?**
 
-If we stop and start an instance in AWS EC2, the IP address of the instance is changed. So, if we need to connect from a local machine, we need to ssh using a new IP address. 
-We can revert this behavior by using Elastic IP. Elastic IP allows the user to create an IP and associate with the instance. Once the IP is associated, it doesn’t change when we reboot the instance.  
+**If we stop and start an instance in AWS EC2, the IP address of the instance is changed. So, if we need to connect from a local machine, we need to ssh using a new IP address. **
+**We can revert this behavior by using Elastic IP. Elastic IP allows the user to create an IP and associate with the instance. Once the IP is associated, it doesn’t change when we reboot the instance.**  
 
 Charges for Elastic IPs 
 ![image](https://user-images.githubusercontent.com/61173798/75949118-2049da80-5e5a-11ea-85c7-8c7ee91f978a.png)
