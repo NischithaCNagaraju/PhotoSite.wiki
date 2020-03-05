@@ -37,21 +37,22 @@ Choose a Free tier instance type
 
 Leave it to the default setting
 
-
+![image](https://user-images.githubusercontent.com/61173798/75948506-7e75be00-5e58-11ea-9d5d-460719472aba.png)
 
 Configure security group
-
+![image](https://user-images.githubusercontent.com/61173798/75948520-85043580-5e58-11ea-83de-a8371b43c3f4.png)
 
 
 
 
 Launch the ubuntu instance 
-
+![image](https://user-images.githubusercontent.com/61173798/75948551-9cdbb980-5e58-11ea-9d43-0c26bb89f74e.png)
 
 
 
 Create new key pair 
 
+![image](https://user-images.githubusercontent.com/61173798/75948569-aebd5c80-5e58-11ea-9dd2-29b8c4b930d0.png)
 
 
 Instance is running 
