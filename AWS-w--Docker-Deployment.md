@@ -20,7 +20,7 @@ The main purpose of this project is to
 Section 2: Demonstration of Application working
 
 Login to AWS Console. We can find EC2 option in the All services tab
-
+![image](https://user-images.githubusercontent.com/61173798/75943973-5895ec80-5e4b-11ea-89e5-e0ffe49df0db.png)
 
 
 Launch instance 
